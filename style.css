@@ -1,0 +1,303 @@
+:root {
+  --bg: #f6f1e7;
+  --paper: #fcfaf5;
+  --ink: #22201e;
+  --muted: #5e5850;
+  --accent: #a63d24;
+  --sage: #2e5642;
+  --rule: #d5cbb8;
+  --max-w: 820px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.72;
+  font-size: 18px;
+  padding: 2rem 1rem 4rem;
+}
+
+.sheet {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  background-color: var(--paper);
+  border: 1px solid var(--rule);
+  padding: 3.5rem 3.5rem 3rem;
+  box-shadow: 0 10px 30px rgba(34, 32, 30, 0.05);
+}
+
+/* Testata stile stamperia */
+header {
+  text-align: center;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 1.75rem;
+  margin-bottom: 2rem;
+}
+
+.kicker {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: clamp(2.1rem, 4.8vw, 3.1rem);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+  margin-bottom: 0.65rem;
+}
+
+h1 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+h1 a:hover {
+  color: var(--accent);
+}
+
+.subtitle {
+  font-style: italic;
+  color: var(--muted);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Menu di navigazione */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem 1.4rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 2.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+
+nav a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 2px;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+  font-weight: 600;
+}
+
+/* Sezioni e tipografia */
+section {
+  margin-bottom: 2.6rem;
+}
+
+h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 0.35rem;
+  margin-bottom: 1.1rem;
+  letter-spacing: -0.01em;
+}
+
+h3 {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--sage);
+  margin-top: 1.25rem;
+  margin-bottom: 0.35rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  text-align: justify;
+}
+
+.drop-cap::first-letter {
+  float: left;
+  font-size: 3.4rem;
+  line-height: 0.82;
+  padding-right: 0.5rem;
+  padding-top: 0.12rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+blockquote {
+  border-left: 3px solid var(--accent);
+  padding: 0.65rem 1.25rem;
+  margin: 1.5rem 0;
+  background-color: var(--bg);
+  font-style: italic;
+  color: #36322d;
+}
+
+.ornament {
+  text-align: center;
+  color: var(--rule);
+  font-size: 1rem;
+  letter-spacing: 0.6em;
+  margin: 2.2rem 0;
+  user-select: none;
+}
+
+/* Griglia del ciclo pedagogico */
+.cycle {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+  margin: 1.5rem 0;
+}
+
+.cycle-box {
+  border: 1px solid var(--rule);
+  background-color: var(--bg);
+  padding: 1.2rem 1.1rem;
+}
+
+.cycle-num {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  display: block;
+}
+
+.cycle-box h3 {
+  margin-top: 0;
+  color: var(--ink);
+  font-size: 1.05rem;
+}
+
+.cycle-box p {
+  font-size: 0.94rem;
+  line-height: 1.55;
+  margin-bottom: 0;
+  text-align: left;
+}
+
+/* Schede per articoli ed esperienze */
+.card {
+  border: 1px solid var(--rule);
+  background-color: var(--bg);
+  padding: 1.4rem 1.5rem;
+  margin-bottom: 1.4rem;
+}
+
+.card-meta {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  margin-bottom: 0.35rem;
+}
+
+.card h3 {
+  margin-top: 0;
+  color: var(--ink);
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+/* Elenchi curati */
+ul.clean-list {
+  list-style: none;
+  margin: 0.75rem 0 1.2rem;
+}
+
+ul.clean-list li {
+  position: relative;
+  padding-left: 1.35rem;
+  margin-bottom: 0.65rem;
+}
+
+ul.clean-list li::before {
+  content: "▪";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--ink);
+}
+
+.note-box {
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+  padding: 1.1rem 0;
+  margin: 1.5rem 0;
+  font-size: 0.96rem;
+  color: #3a3631;
+}
+
+/* Piè di pagina */
+footer {
+  border-top: 2px solid var(--ink);
+  margin-top: 3rem;
+  padding-top: 1.4rem;
+  text-align: center;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 720px) {
+  body {
+    padding: 0.75rem 0.5rem 2.5rem;
+    font-size: 16.5px;
+  }
+
+  .sheet {
+    padding: 2rem 1.35rem 1.8rem;
+  }
+
+  .cycle {
+    grid-template-columns: 1fr;
+  }
+
+  p {
+    text-align: left;
+  }
+}
